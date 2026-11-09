@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=meghnaik7" alt="meghnaik7" /></a> </p>
 
-- 🔭 I’m currently working on [DSA-Visualizer][def]
+- 🔭 I’m currently working on [DSA-Visualizer](https://github.com/meghnaik7/DSA-VISUALIZER)
 
 - 🌱 I’m currently learning **GEN-AI , LangChain**
 
@@ -29,6 +29,3 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=meghnaik7&show_icons=true&locale=en&layout=compact" alt="meghnaik7" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=meghnaik7&show_icons=true&locale=en" alt="meghnaik7" /></p>
-
-
-[def]: https://github.com/meghnaik7/DSA-VISUALIZER
