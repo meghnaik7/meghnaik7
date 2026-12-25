@@ -93,10 +93,7 @@ Leading outreach, building connections and engaging students in technical events
 <div align="center">
   <img width="85%" src="https://streak-stats.demolab.com?user=meghnaik7&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
   <br />
-  <a href="https://github.com/meghnaik7#contribution-activity">
-    <img width="95%" src="https://ghchart.rshah.org/2563EB/meghnaik7" alt="GitHub contribution calendar" />
-  </a>
-  <br />
+
   <a href="https://github.com/meghnaik7#contribution-activity">View contribution activity on GitHub</a>
 </div>
 
