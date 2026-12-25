@@ -1,6 +1,6 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Megh%20Naik&fontSize=48&fontColor=FFFFFF&fontAlignY=35" alt="Megh Naik" />
-  <h2>Backend Developer · ICPC Regionalist · Tech Community Leader</h2>
+  <h2>Backend Developer · ICPC Regionalist · Fast Learner</h2>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Java+%7C+Spring+Boot+%7C+Python+%7C+Django;Node.js+%7C+TypeScript;Exploring+Distributed+Systems+%26+GenAI;Building.+Learning.+Solving." alt="Backend engineering, distributed systems and GenAI" />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meghnaik/)
@@ -10,6 +10,8 @@
   ![ICPC](https://img.shields.io/badge/ICPC-Chennai%20Regionalist-2563EB?style=flat-square)
   ![Problems](https://img.shields.io/badge/DSA-900%2B%20Problems-16A34A?style=flat-square)
   ![Graduation](https://img.shields.io/badge/DDU-Class%20of%202028-64748B?style=flat-square)
+
+   ![Profile views](https://komarev.com/ghpvc/?username=meghnaik7&label=Profile%20Views&color=2563EB&style=flat-square)
 </div>
 
 ## 👨‍💻 About Me
@@ -93,7 +95,6 @@ Leading outreach, building connections and engaging students in technical events
 <div align="center">
   <img width="85%" src="https://streak-stats.demolab.com?user=meghnaik7&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
   <br />
-
   <a href="https://github.com/meghnaik7#contribution-activity">View contribution activity on GitHub</a>
 </div>
 
