@@ -1,7 +1,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Megh%20Naik&fontSize=48&fontColor=FFFFFF&fontAlignY=35" alt="Megh Naik" />
-  <h2>Backend Developer · ICPC Regionalist · Continuous Learner</h2>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Java+%7C+Spring+Boot+%7C+Python+%7C+Django;Exploring+Distributed+Systems+%26+GenAI;Building.+Learning.+Solving." alt="Backend engineering, distributed systems and GenAI" />
+  <h2>Backend Developer · ICPC Regionalist · Tech Community Leader</h2>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Java+%7C+Spring+Boot+%7C+Python+%7C+Django;Node.js+%7C+TypeScript;Exploring+Distributed+Systems+%26+GenAI;Building.+Learning.+Solving." alt="Backend engineering, distributed systems and GenAI" />
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meghnaik/)
   [![Codolio](https://img.shields.io/badge/Codolio-111827?style=for-the-badge)](https://codolio.com/profile/meghnaik)
@@ -16,7 +16,7 @@
 
 I'm an Information Technology undergraduate at **Dharmsinh Desai University (2024–2028)**, interested in building reliable backend systems and solving challenging engineering problems.
 
-- Building applications with Java, Spring Boot, Python and Django.
+- Building applications with Java, Spring Boot, Python and Django; learning Node.js and TypeScript.
 - Exploring microservices, distributed systems, system design and Generative AI.
 - ICPC Chennai Regionalist and competitive programmer.
 - Outreach Lead at IBM Student Chapter, DDU.
@@ -27,8 +27,8 @@ I'm an Information Technology undergraduate at **Dharmsinh Desai University (202
 
 | Domain | Technologies |
 | :--- | :--- |
-| Languages | ![Languages](https://skillicons.dev/icons?i=java,c,cpp,python,js&theme=dark) |
-| Backend | ![Backend](https://skillicons.dev/icons?i=spring,django&theme=dark) <br> Spring Security · Spring Data JPA · REST APIs · JWT |
+| Languages | ![Languages](https://skillicons.dev/icons?i=java,c,cpp,python,js,ts&theme=dark) |
+| Backend | ![Backend](https://skillicons.dev/icons?i=spring,django,nodejs&theme=dark) <br> Spring Security · Spring Data JPA · REST APIs · JWT |
 | Database | ![Database](https://skillicons.dev/icons?i=postgres,sqlite&theme=dark) <br> SQL · Relational database design |
 | Frontend | ![Frontend](https://skillicons.dev/icons?i=react,html,css&theme=dark) |
 | Cloud & Tools | ![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,postman&theme=dark) |
@@ -92,9 +92,12 @@ Leading outreach, building connections and engaging students in technical events
 
 <div align="center">
   <img width="85%" src="https://streak-stats.demolab.com?user=meghnaik7&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-  
   <br />
- 
+  <a href="https://github.com/meghnaik7#contribution-activity">
+    <img width="95%" src="https://ghchart.rshah.org/2563EB/meghnaik7" alt="GitHub contribution calendar" />
+  </a>
+  <br />
+  <a href="https://github.com/meghnaik7#contribution-activity">View contribution activity on GitHub</a>
 </div>
 
 ---
