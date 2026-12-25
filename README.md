@@ -1,17 +1,8 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Megh%20Naik&fontSize=48&fontColor=FFFFFF&fontAlignY=35" alt="Megh Naik" />
-  <h2>Backend Developer · ICPC Regionalist · Fast Learner</h2>
+  <h2>Backend Developer · ICPC Regionalist · Problem Solver</h2>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Java+%7C+Spring+Boot+%7C+Python+%7C+Django;Node.js+%7C+TypeScript;Exploring+Distributed+Systems+%26+GenAI;Building.+Learning.+Solving." alt="Backend engineering, distributed systems and GenAI" />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meghnaik/)
-  [![Codolio](https://img.shields.io/badge/Codolio-111827?style=for-the-badge)](https://codolio.com/profile/meghnaik)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MeghNaik/)
-
-  ![ICPC](https://img.shields.io/badge/ICPC-Chennai%20Regionalist-2563EB?style=flat-square)
-  ![Problems](https://img.shields.io/badge/DSA-900%2B%20Problems-16A34A?style=flat-square)
-  ![Graduation](https://img.shields.io/badge/DDU-Class%20of%202028-64748B?style=flat-square)
-
-   ![Profile views](https://komarev.com/ghpvc/?username=meghnaik7&label=Profile%20Views&color=2563EB&style=flat-square)
 </div>
 
 ## 👨‍💻 About Me
@@ -29,12 +20,14 @@ I'm an Information Technology undergraduate at **Dharmsinh Desai University (202
 
 | Domain | Technologies |
 | :--- | :--- |
-| Languages | ![Languages](https://skillicons.dev/icons?i=java,c,cpp,python,js,ts&theme=dark) |
-| Backend | ![Backend](https://skillicons.dev/icons?i=spring,django,nodejs&theme=dark) <br> Spring Security · Spring Data JPA · REST APIs · JWT |
+| Languages | ![Languages](https://skillicons.dev/icons?i=java,c,cpp,python,js&theme=dark) <br> SQL |
+| Backend | ![Backend](https://skillicons.dev/icons?i=spring,django&theme=dark) <br> Spring Security · Spring Data JPA · REST APIs · JWT |
 | Database | ![Database](https://skillicons.dev/icons?i=postgres,sqlite&theme=dark) <br> SQL · Relational database design |
 | Frontend | ![Frontend](https://skillicons.dev/icons?i=react,html,css&theme=dark) |
 | Cloud & Tools | ![Tools](https://skillicons.dev/icons?i=aws,docker,git,github,postman&theme=dark) |
 | Generative AI | LLM APIs · Prompt Engineering · RAG and AI Agent Fundamentals |
+| Core Computer Science | Data Structures & Algorithms · OOP · DBMS · Computer Networks |
+| Currently Learning | ![Learning](https://skillicons.dev/icons?i=nodejs,ts&theme=dark) <br> Microservices · Distributed Systems · System Design |
 
 ## 🚀 Featured Projects
 
@@ -42,7 +35,8 @@ I'm an Information Technology undergraduate at **Dharmsinh Desai University (202
 ![Status](https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=flat-square) ![Team](https://img.shields.io/badge/Project-Collaborative-2563EB?style=flat-square)
 
 A collaborative platform for AI-powered visualization of algorithms and data structures.
-- Backend architecture with REST APIs, JWT authentication and PostgreSQL persistence.
+**Backend contributions (shared with my teammate):**
+- REST API development, JWT authentication and PostgreSQL persistence.
 - SHA-256 cache keys and JSONB artifact storage designed to reduce redundant LLM requests.
 - Frontend and AI service integration are in progress.
 
@@ -60,7 +54,7 @@ A dashboard for importing student records, filtering and searching data, and exp
 
 **Stack:** Python · Django · Pandas · SQLite · HTML/CSS
 
-## 🏆 Competitive Programming & Achievements
+## 🏆 Achievements & Certifications
 
 | Achievement | Details |
 | :--- | :--- |
@@ -73,6 +67,8 @@ A dashboard for importing student records, filtering and searching data, and exp
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MeghNaik/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/meghnaik)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/meghnaik)
+
+[![Codolio](https://img.shields.io/badge/Codolio-111827?style=for-the-badge)](https://codolio.com/profile/meghnaik)
 
 </div>
 
@@ -93,13 +89,26 @@ Leading outreach, building connections and engaging students in technical events
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img width="85%" src="https://streak-stats.demolab.com?user=meghnaik7&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=meghnaik7&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
   <br />
   <a href="https://github.com/meghnaik7#contribution-activity">View contribution activity on GitHub</a>
 </div>
 
 ---
+
+## 🌐 Connect with Me
+
 <div align="center">
+
+Open to connecting with developers, recruiters and fellow technology enthusiasts.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meghnaik/) ![Profile views](https://komarev.com/ghpvc/?username=meghnaik7&label=Profile%20Views&color=2563EB&style=flat-square)
+
+</div>
+
+<div align="center">
+
+
   <b>Stay curious. Build consistently. Keep improving.</b>
   <br />
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" alt="" />
